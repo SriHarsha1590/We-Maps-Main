@@ -165,4 +165,4 @@ WeMaps is designed for ongoing growth and innovation. Planned and potential futu
 
 For questions, suggestions, or to get in touch directly:
 
-- **Email:** esanni04@gmail.com
+- **Email:** sriharshanandiraju@gmail.com
